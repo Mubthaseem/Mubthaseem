@@ -53,8 +53,8 @@
 ### Telemetry & Lap Times
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Mubthaseem&show_icons=true&title_color=ef4444&icon_color=ef4444&text_color=e2e8f0&bg_color=0d1117&hide_border=true" alt="GitHub Telemetry" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mubthaseem&layout=compact&title_color=ef4444&text_color=e2e8f0&bg_color=0d1117&hide_border=true" alt="Engine Mix" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=Mubthaseem&show_icons=true&title_color=ef4444&icon_color=ef4444&text_color=e2e8f0&bg_color=0d1117&hide_border=true" alt="GitHub Telemetry" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Mubthaseem&layout=compact&title_color=ef4444&text_color=e2e8f0&bg_color=0d1117&hide_border=true" alt="Engine Mix" />
 </div>
 
 <div align="center">
