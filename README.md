@@ -44,9 +44,7 @@
 | Build | Class | Spec |
 | :--- | :--- | :--- |
 | **[gemini-watermark-remover](https://github.com/Mubthaseem/gemini-watermark-remover)** | `AI Media` | Client-side Reverse Alpha Blending & WebCodecs cleaner at [zarc.site](https://zarc.site) |
-| **[portfolio](https://github.com/Mubthaseem/portfolio)** | `Web` | Developer portfolio at [mubthaseem.vercel.app](https://mubthaseem.vercel.app) |
-| **[ERP-BACKEND](https://github.com/Mubthaseem/ERP-BACKEND)** / **[ERP-FRONTEND](https://github.com/Mubthaseem/ERP-FRONTEND)** | `Full-Stack` | Enterprise / college ERP platform |
-| **[KERALAHUB](https://github.com/Mubthaseem/KERALAHUB)** | `TypeScript` | Web platform built with TypeScript |
+| **[zetasports-flutter](https://github.com/Mubthaseem/zetasports-flutter)** | `Mobile` | Cross-platform Flutter sports application |
 
 ---
 
